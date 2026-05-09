@@ -1,0 +1,179 @@
+{
+	"info": {
+		"_postman_id": "a6568cb1-a5db-4144-b589-9cc6d7ad0314",
+		"name": "HR_Email",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "35150064"
+	},
+	"item": [
+		{
+			"name": "Email",
+			"item": [
+				{
+					"name": "Send Registration Token Mail",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMjE4MTg4LCJleHAiOjE3NDIyMjE3ODh9.xLpVDRu98MzuCATpBWgWtPBRuoAgHIsXKyqKJUR1OuY",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"recipientEmail\": \"anita1111chen@gmail.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9004/email/send-registration",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9004",
+							"path": [
+								"email",
+								"send-registration"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Send Application Status",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMjE5Njc1LCJleHAiOjE3NDIyMjMyNzV9.oodd0HobCTK_MOehU8hRLZYPFnr2xVK8YpK1sMOfqaU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9000/email/onboarding/reject/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"email",
+								"onboarding",
+								"reject",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Send I20 Confirmation",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMjE5Njc1LCJleHAiOjE3NDIyMjMyNzV9.oodd0HobCTK_MOehU8hRLZYPFnr2xVK8YpK1sMOfqaU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9000/email/i20/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"email",
+								"i20",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Send OPT receipt Confirmation",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMjE5Njc1LCJleHAiOjE3NDIyMjMyNzV9.oodd0HobCTK_MOehU8hRLZYPFnr2xVK8YpK1sMOfqaU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9000/email/opt-receipt/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"email",
+								"opt-receipt",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Send OPT EAD Confirmation Copy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMjE5Njc1LCJleHAiOjE3NDIyMjMyNzV9.oodd0HobCTK_MOehU8hRLZYPFnr2xVK8YpK1sMOfqaU",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:9000/email/opt-ead/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9000",
+							"path": [
+								"email",
+								"opt-ead",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

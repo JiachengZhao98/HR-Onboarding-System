@@ -1,0 +1,55 @@
+# ─── OS / Editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated
+.factorypath
+
+# ─── Java / Maven ─────────────────────────────────────────────
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+HELP.md
+
+# ─── Node / Vite ──────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Secrets / config with credentials ────────────────────────
+# Real configs contain DB URLs, AWS keys, JWT secrets — only the
+# *.example templates should be tracked. Copy them and fill in
+# locally.
+backend/*/src/main/resources/application.yml
+backend/*/src/main/resources/application-*.yml
+backend/*/src/main/resources/bootstrap.yml
+backend/*/src/main/resources/bootstrap-*.yml
+!backend/*/src/main/resources/application.yml.example
+!backend/*/src/main/resources/bootstrap.yml.example
+
+# Generic credential / env files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+credentials*

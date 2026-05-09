@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: application-service
+  profiles:
+    active: development
+  cloud:
+    config:
+      name: app-service
+      uri: http://localhost:8888
+      label: main
+  datasource:
+    url: jdbc:mysql://<db-host>:3306/application_db?useSSL=false&createDatabaseIfNotExist=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:changeme}
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+jwt:
+  secret: ${JWT_SECRET:replace-with-a-long-random-string}
+
+aws:
+  s3:
+    access-key: ${AWS_ACCESS_KEY_ID}
+    secret-key: ${AWS_SECRET_ACCESS_KEY}
+    bucket-name: ${AWS_S3_BUCKET}
+  region: ${AWS_REGION:us-east-1}

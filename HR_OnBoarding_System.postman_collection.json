@@ -1,0 +1,397 @@
+{
+	"info": {
+		"_postman_id": "c117b571-d931-4fad-8f12-34e18fedee9b",
+		"name": "HR_OnBoarding_System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "35016693"
+	},
+	"item": [
+		{
+			"name": "Employee",
+			"item": [
+				{
+					"name": "hr",
+					"item": [
+						{
+							"name": "http://localhost:9001/employees/hr",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/hr",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/hr/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d448d6b4bfc530b25cf72b",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d448d6b4bfc530b25cf72b"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/hr/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"documentId\": \"2\",\n  \"comment\": \"HR reviewed and updated comment\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d448d6b4bfc530b25cf72b/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d448d6b4bfc530b25cf72b",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": " http://localhost:9001/employees/hr/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"houseId\": \"123\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d448d6b4bfc530b25cf72b",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d448d6b4bfc530b25cf72b"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "user",
+					"item": [
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d30a04f1138df724b086e0"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"_id\": \"67d30a04f1138df724b086e0\", \n  \"userId\": \"u1001\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe\",\n  \"middleName\": \"Smith\",\n  \"preferredName\": \"Johnny\",\n  \"email\": \"123@example.com\",\n  \"cellPhone\": \"123-456-7890\",\n  \"workPhone\": \"234-567-8901\",\n  \"gender\": \"Male\",\n  \"ssn\": \"123-45-6789\",\n  \"dob\": \"1990-01-01T00:00:00.000Z\",\n  \"startDate\": \"2025-03-01T00:00:00.000Z\",\n  \"endDate\": null,\n  \"driverLicense\": \"D1234567\",\n  \"driverLicenseExpiration\": \"2027-03-01T00:00:00.000Z\",\n  \"houseId\": \"house101\",\n  \"contacts\": [\n    {\n      \"id\": \"c1\",\n      \"firstName\": \"Jane\",\n      \"lastName\": \"Doe\",\n      \"middleName\": \"\",\n      \"phone\": \"111-222-3333\",\n      \"alternatePhone\": \"444-555-6666\",\n      \"email\": \"jane.doe@example.com\",\n      \"relationship\": \"Spouse\",\n      \"type\": \"Emergency\"\n    }\n  ],\n  \"addresses\": [\n    {\n      \"id\": \"a1\",\n      \"addressLine1\": \"123 Main St\",\n      \"addressLine2\": \"Apt 4B\",\n      \"city\": \"New York\",\n      \"state\": \"NY\",\n      \"zipCode\": \"10001\"\n    }\n  ],\n  \"visaStatus\": [\n    {\n      \"id\": \"v1\",\n      \"visaType\": \"H1-B\",\n      \"activeFlag\": true,\n      \"startDate\": \"2025-03-01T00:00:00.000Z\",\n      \"endDate\": \"2028-03-01T00:00:00.000Z\",\n      \"lastModificationDate\": \"2025-03-12T00:00:00.000Z\"\n    }\n  ],\n  \"personalDocuments\": [\n    {\n      \"id\": \"d1\",\n      \"path\": \"s3://your-bucket/docs/d1.pdf\",\n      \"title\": \"Resume\",\n      \"comment\": \"Latest resume\",\n      \"createDate\": \"2025-03-12T00:00:00.000Z\"\n    }\n  ]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d30a04f1138df724b086e0"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d30a04f1138df724b086e0",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"_id\": \"67d30a04f1138df724b086e2\",\n  \"userId\": \"2\",\n  \"firstName\": \"John\",\n  \"lastName\": \"Jo\",\n  \"middleName\": \"M\",\n  \"preferredName\": \"John\",\n  \"email\": \"john@company.com\",\n  \"cellPhone\": \"987-654-3210\",\n  \"workPhone\": \"876-543-2109\",\n  \"gender\": \"Male\",\n  \"ssn\": \"987-65-4321\",\n  \"dob\": \"1995-05-15T00:00:00.000Z\",\n  \"startDate\": \"2025-01-01T00:00:00.000Z\",\n  \"endDate\": null,\n  \"driverLicense\": \"D7654322\",\n  \"driverLicenseExpiration\": \"2028-01-01T00:00:00.000Z\",\n  \"houseId\": \"house202\",\n  \"contacts\": [\n    {\n      \"id\": \"c2\",\n      \"firstName\": \"Bob\",\n      \"lastName\": \"Wang\",\n      \"middleName\": \"\",\n      \"phone\": \"222-333-4444\",\n      \"alternatePhone\": \"555-666-7777\",\n      \"email\": \"bob.wang@example.com\",\n      \"relationship\": \"Brother\",\n      \"type\": \"Emergency\"\n    }\n  ],\n  \"addresses\": [\n    {\n      \"id\": \"2\",\n      \"addressLine1\": \"123 Elm St\",\n      \"addressLine2\": \"Suite 2C\",\n      \"city\": \"Los Angeles\",\n      \"state\": \"CA\",\n      \"zipCode\": \"90001\"\n    }\n  ],\n  \"visaStatus\": [\n    {\n      \"id\": \"2\",\n      \"visaType\": \"F1\",\n      \"activeFlag\": false,\n      \"startDate\": \"2025-01-01T00:00:00.000Z\",\n      \"endDate\": \"2027-01-01T00:00:00.000Z\",\n      \"lastModificationDate\": \"2025-01-15T00:00:00.000Z\"\n    }\n  ],\n  \"personalDocuments\": [\n    {\n      \"id\": \"2\",\n      \"path\": \"s3://your-bucket/docs/2.pdf\",\n      \"title\": \"Diploma\",\n      \"comment\": \"Master's Diploma\",\n      \"createDate\": \"2025-01-15T00:00:00.000Z\"\n    }\n  ]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": \"d2\",\n  \"path\": \"s3://your-bucket/docs/d2.pdf\",\n  \"title\": \"Certification\",\n  \"comment\": \"Initial upload\",\n  \"createDate\": \"2025-04-01T00:00:00.000Z\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d30a04f1138df724b086e0",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/byUserId/2",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/byUserId/2",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"byUserId",
+										"2"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Authentication",
+			"item": [
+				{
+					"name": "Login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"usernameOrEmail\": \"sara\",\r\n    \"password\": \"123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:9005/login",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"token\": \"161c0a2a-49e7-49b8-b61b-ede802b2329a\",\r\n    \"username\": \"alice\",\r\n    \"password\": \"12345678\",\r\n    \"email\": \"alice@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:9005/register",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Generate Token",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMTg4MTg5LCJleHAiOjE3NDIxOTE3ODl9.t6ITMBVWGWlbZp4ynbdihOnOPAiYz5Ul6YKfYiu6Hq0",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"alice@gmail.com\",\r\n    \"createdBy\": \"sara\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:9005/generate-token",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"generate-token"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Validate JWT",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:9005/validate?token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbGljZSIsInVpZCI6NCwiYWN0aXZlIjp0cnVlLCJhdXRob3JpdGllcyI6WyJFTVBMT1lFRSJdLCJpYXQiOjE3NDIxODgzNDUsImV4cCI6MTc0MjE5MTk0NX0.KYqYeGTXYLjIENSlXBmqlZkRNz2L39dqzj2aWiFHm_Y",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"validate"
+							],
+							"query": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbGljZSIsInVpZCI6NCwiYWN0aXZlIjp0cnVlLCJhdXRob3JpdGllcyI6WyJFTVBMT1lFRSJdLCJpYXQiOjE3NDIxODgzNDUsImV4cCI6MTc0MjE5MTk0NX0.KYqYeGTXYLjIENSlXBmqlZkRNz2L39dqzj2aWiFHm_Y"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

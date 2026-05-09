@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    config:
+      name: gateway-service
+      uri: http://localhost:8888 # config server location
+      label: main
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"

@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: employee-service
+  profiles:
+    active: development
+  cloud:
+    config:
+      name: employee-service
+      uri: http://localhost:8888
+      label: main
+      fail-fast: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+jwt:
+  secret: ${JWT_SECRET:replace-with-a-long-random-string}

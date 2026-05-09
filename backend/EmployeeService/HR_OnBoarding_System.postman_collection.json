@@ -1,0 +1,437 @@
+{
+	"info": {
+		"_postman_id": "c117b571-d931-4fad-8f12-34e18fedee9b",
+		"name": "HR_OnBoarding_System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "35016693"
+	},
+	"item": [
+		{
+			"name": "Employee",
+			"item": [
+				{
+					"name": "hr",
+					"item": [
+						{
+							"name": "http://localhost:9001/employees/hr",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/hr",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/hr/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d8c0945adbf54b66103612",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d8c0945adbf54b66103612"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/hr/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"documentId\": \"2\",\n  \"comment\": \"HR reviewed and updated comment\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d8c0945adbf54b66103612/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d8c0945adbf54b66103612",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": " http://localhost:9001/employees/hr/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"houseId\": \"123\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/67d8c0945adbf54b66103612",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"67d8c0945adbf54b66103612"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/hr/search?keyword=John",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/hr/search?keyword=John",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"hr",
+										"search"
+									],
+									"query": [
+										{
+											"key": "keyword",
+											"value": "John"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "user",
+					"item": [
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/67d8c0945adbf54b66103612",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d8c0945adbf54b66103612"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"_id\": \"67d30a04f1138df724b086e0\", \n  \"userId\": \"2\",\n    \"firstName\": \"Sara\",\n    \"lastName\": \"Johnson\",\n    \"middleName\": \"Elizabeth\",\n    \"preferredName\": \"Sara\",\n    \"email\": \"sara@company.com\",\n    \"cellPhone\": \"555-456-7890\",\n    \"workPhone\": \"555-654-3210\",\n    \"gender\": \"Female\",\n    \"ssn\": \"234-56-7890\",\n    \"dob\": \"1988-08-25T00:00:00.000Z\",\n    \"startDate\": \"2025-03-13T12:00:00.000Z\",\n    \"endDate\": null,\n    \"driverLicense\": \"D2345678\",\n    \"driverLicenseExpiration\": \"2028-08-25T00:00:00.000Z\",\n    \"houseId\": \"house102\",\n    \"contacts\": [\n      {\n        \"id\": \"2\",\n        \"firstName\": \"Mark\",\n        \"lastName\": \"Johnson\",\n        \"middleName\": \"\",\n        \"phone\": \"555-345-6789\",\n        \"alternatePhone\": \"555-789-1234\",\n        \"email\": \"mark.johnson@example.com\",\n        \"relationship\": \"Brother\",\n        \"type\": \"Emergency\"\n      }\n    ],\n    \"addresses\": [\n      {\n        \"id\": \"2\",\n        \"addressLine1\": \"456 Oak St\",\n        \"addressLine2\": \"Suite 202\",\n        \"city\": \"Los Angeles\",\n        \"state\": \"CA\",\n        \"zipCode\": \"90001\"\n      }\n    ],\n    \"visaStatus\": [],\n    \"personalDocuments\": []\n  },\n  {\n    \"_id\": \"67d30a04f1138df724b086e3\",\n    \"userId\": \"3\",\n    \"firstName\": \"Emma\",\n    \"lastName\": \"Brown\",\n    \"middleName\": \"Grace\",\n    \"preferredName\": \"Em\",\n    \"email\": \"emma@company.com\",\n    \"cellPhone\": \"555-678-9012\",\n    \"workPhone\": \"555-210-9876\",\n    \"gender\": \"Female\",\n    \"ssn\": \"345-67-8901\",\n    \"dob\": \"1992-12-10T00:00:00.000Z\",\n    \"startDate\": \"2025-03-13T12:00:00.000Z\",\n    \"endDate\": null,\n    \"driverLicense\": \"D3456789\",\n    \"driverLicenseExpiration\": \"2029-12-10T00:00:00.000Z\",\n    \"houseId\": \"house103\",\n    \"contacts\": [\n      {\n        \"id\": \"3\",\n        \"firstName\": \"Laura\",\n        \"lastName\": \"Brown\",\n        \"middleName\": \"\",\n        \"phone\": \"555-543-2109\",\n        \"alternatePhone\": \"555-876-4321\",\n        \"email\": \"laura.brown@example.com\",\n        \"relationship\": \"Mother\",\n        \"type\": \"Emergency\"\n      }\n    ],\n    \"addresses\": [\n      {\n        \"id\": \"3\",\n        \"addressLine1\": \"789 Pine St\",\n        \"addressLine2\": \"\",\n        \"city\": \"Chicago\",\n        \"state\": \"IL\",\n        \"zipCode\": \"60601\"\n      }\n    ],\n    \"visaStatus\": [\n      {\n        \"id\": \"2\",\n        \"visaType\": \"Green Card\",\n        \"activeFlag\": true,\n        \"startDate\": \"2023-06-15T00:00:00.000Z\",\n        \"endDate\": null,\n        \"lastModificationDate\": \"2025-03-13T12:00:00.000Z\"\n      }\n    ],\n    \"personalDocuments\": []\n  }",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/67d30a04f1138df724b086e0",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d30a04f1138df724b086e0"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/67d8c0945adbf54b66103612/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d8c0945adbf54b66103612",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"_id\": \"67d30a04f1138df724b086e4\",\n    \"userId\": \"4\",\n    \"firstName\": \"Alice\",\n    \"lastName\": \"Williams\",\n    \"middleName\": \"Marie\",\n    \"preferredName\": \"Ali\",\n    \"email\": \"alice@gmail.com\",\n    \"cellPhone\": \"555-901-2345\",\n    \"workPhone\": \"555-432-1098\",\n    \"gender\": \"Female\",\n    \"ssn\": \"456-78-9012\",\n    \"dob\": \"1995-03-30T00:00:00.000Z\",\n    \"startDate\": \"2025-03-16T22:12:24.726Z\",\n    \"endDate\": null,\n    \"driverLicense\": \"D4567890\",\n    \"driverLicenseExpiration\": \"2030-03-30T00:00:00.000Z\",\n    \"houseId\": \"house104\",\n    \"contacts\": [\n      {\n        \"id\": \"4\",\n        \"firstName\": \"Robert\",\n        \"lastName\": \"Williams\",\n        \"middleName\": \"\",\n        \"phone\": \"555-654-0987\",\n        \"alternatePhone\": \"555-765-4321\",\n        \"email\": \"robert.williams@example.com\",\n        \"relationship\": \"Father\",\n        \"type\": \"Emergency\"\n      }\n    ],\n    \"addresses\": [\n      {\n        \"id\": \"4\",\n        \"addressLine1\": \"101 Maple St\",\n        \"addressLine2\": \"Unit 5A\",\n        \"city\": \"Houston\",\n        \"state\": \"TX\",\n        \"zipCode\": \"77001\"\n      }\n    ],\n    \"visaStatus\": [],\n    \"personalDocuments\": [\n      {\n        \"id\": \"2\",\n        \"path\": \"s3://your-bucket/docs/alice_id.pdf\",\n        \"title\": \"ID Proof\",\n        \"comment\": \"Government issued ID\",\n        \"createDate\": \"2025-03-16T22:12:24.726Z\"\n      }\n    ]\n  }",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d30a04f1138df724b086e0/documents",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"id\": \"d2\",\n  \"path\": \"s3://your-bucket/docs/d2.pdf\",\n  \"title\": \"Certification\",\n  \"comment\": \"Initial upload\",\n  \"createDate\": \"2025-04-01T00:00:00.000Z\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/67d8c0945adbf54b66103612/documents",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d8c0945adbf54b66103612",
+										"documents"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/byUserId/2",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/byUserId/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"byUserId",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:<port>/employees/67d8c0945adbf54b66103612/documents/upload",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "file",
+											"type": "file",
+											"src": "/Users/chsy/Desktop/OnBoarding Project/S3+Buckets+Guide.pdf"
+										},
+										{
+											"key": "title",
+											"value": "file1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "http://localhost:9001/employees/67d8c0945adbf54b66103612/documents/upload",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d8c0945adbf54b66103612",
+										"documents",
+										"upload"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "http://localhost:9001/employees/67d8c0945adbf54b66103612/documents/download",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:9001/employees/67d8c0945adbf54b66103612/documents/download?documentId=employees/67d8c0945adbf54b66103612/1742330201285_S3%2BBuckets%2BGuide.pdf",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "9001",
+									"path": [
+										"employees",
+										"67d8c0945adbf54b66103612",
+										"documents",
+										"download"
+									],
+									"query": [
+										{
+											"key": "documentId",
+											"value": "employees/67d8c0945adbf54b66103612/1742330201285_S3%2BBuckets%2BGuide.pdf"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "http://localhost:9005/login",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"usernameOrEmail\": \"sara\",\n  \"password\": \"123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:9005/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "9005",
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYXJhIiwidWlkIjoyLCJhY3RpdmUiOnRydWUsImF1dGhvcml0aWVzIjpbIkhSIiwiRU1QTE9ZRUUiXSwiaWF0IjoxNzQyMzMzMTk5LCJleHAiOjE3NDIzMzY3OTl9.MFKHUd8cJlRso9SJIZUhcRxCGinC1_yLJdLpMLxV1x0",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

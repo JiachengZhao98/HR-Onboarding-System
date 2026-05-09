@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: housing-service
+  config:
+    import: "optional:configserver:"
+  datasource:
+    url: jdbc:mysql://<db-host>:3306/housing_db?useSSL=false&createDatabaseIfNotExist=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:changeme}
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: ${JWT_SECRET:replace-with-a-long-random-string}
+  expiration: 3600000
+
+app:
+  password:
+    encode: 0
+  registration:
+    token:
+      expiration:
+        hours: 3
